@@ -543,8 +543,8 @@
       "category": "confiteria",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-01T08:09:01.704074+00:00",
-      "seen_at": "2026-12-01T08:09:14.355584+00:00"
+      "fetched_at": "2026-12-02T06:20:01.065894+00:00",
+      "seen_at": "2026-12-02T06:20:08.964347+00:00"
     },
     "https://coralhipermercados.com/bomba-aceite-manual-3-4-1m-6268.html": {
       "url": "https://coralhipermercados.com/bomba-aceite-manual-3-4-1m-6268.html",
@@ -889,7 +889,7 @@
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00"
   },
   "stats": {
-    "total_runs": 324,
+    "total_runs": 325,
     "total_alerts": 59
   }
 }
