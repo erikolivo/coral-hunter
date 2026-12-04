@@ -4,15 +4,15 @@
       "url": "https://coralhipermercados.com/4ckg0c2-un.html",
       "name": "Cuarzo Azul Galaxia 2400x650x18mm",
       "original_price": 128.88,
-      "discount_price": 38.66,
-      "discount_pct": 70.0,
+      "discount_price": 64.43,
+      "discount_pct": 50.0,
       "image_url": "https://coralhipermercados.com/media/catalog/product/4/c/4ckg0c2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=182&width=192&canvas=192:182",
       "product_id": "381754",
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-11-30T17:48:06.469980+00:00",
-      "seen_at": "2026-11-30T17:48:25.913161+00:00"
+      "fetched_at": "2026-12-04T06:55:35.536833+00:00",
+      "seen_at": "2026-12-04T06:55:46.922180+00:00"
     },
     "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html": {
       "url": "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html",
@@ -186,15 +186,15 @@
       "url": "https://coralhipermercados.com/accesorios-de-pesca-xt-1119-1382.html",
       "name": "Accesorios De Pesca XT-1119/1382",
       "original_price": 40.27,
-      "discount_price": 12.09,
-      "discount_pct": 70.0,
+      "discount_price": 20.14,
+      "discount_pct": 50.0,
       "image_url": "https://coralhipermercados.com/media/catalog/product/5/P/5PZL02S-UN_1789709627689.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=182&width=192&canvas=192:182",
       "product_id": "419608",
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-01T08:08:14.800610+00:00",
-      "seen_at": "2026-12-01T08:09:14.355508+00:00"
+      "fetched_at": "2026-12-04T06:55:18.528954+00:00",
+      "seen_at": "2026-12-04T06:55:46.922145+00:00"
     },
     "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html": {
       "url": "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html",
@@ -889,7 +889,7 @@
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00"
   },
   "stats": {
-    "total_runs": 326,
+    "total_runs": 327,
     "total_alerts": 59
   }
 }
