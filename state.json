@@ -193,8 +193,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-04T06:55:18.528954+00:00",
-      "seen_at": "2026-12-04T06:55:46.922145+00:00"
+      "fetched_at": "2026-12-04T15:31:47.546078+00:00",
+      "seen_at": "2026-12-04T15:32:40.627898+00:00"
     },
     "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html": {
       "url": "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html",
@@ -718,15 +718,15 @@
       "url": "https://coralhipermercados.com/bola-hierro-p-remolque-2-x1-x3-es7370c-3174.html",
       "name": "Bola Hierro Para Remolque 2x1x3 es7370c",
       "original_price": 6.77,
-      "discount_price": 2.71,
-      "discount_pct": 59.9,
+      "discount_price": 3.39,
+      "discount_pct": 49.9,
       "image_url": "https://coralhipermercados.com/media/catalog/product/4/L/4LEVB11-UN_1789692012238.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=182&width=192&canvas=192:182",
       "product_id": "171284",
       "category": "automotriz",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-01T08:08:40.794890+00:00",
-      "seen_at": "2026-12-01T08:09:14.355565+00:00"
+      "fetched_at": "2026-12-04T15:32:12.515691+00:00",
+      "seen_at": "2026-12-04T15:32:40.627913+00:00"
     },
     "https://coralhipermercados.com/4a1304y-un.html": {
       "url": "https://coralhipermercados.com/4a1304y-un.html",
@@ -889,7 +889,7 @@
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00"
   },
   "stats": {
-    "total_runs": 327,
+    "total_runs": 328,
     "total_alerts": 59
   }
 }
