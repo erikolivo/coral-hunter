@@ -11,8 +11,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-04T06:55:35.536833+00:00",
-      "seen_at": "2026-12-04T06:55:46.922180+00:00"
+      "fetched_at": "2026-12-04T22:54:19.937753+00:00",
+      "seen_at": "2026-12-04T22:54:37.545896+00:00"
     },
     "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html": {
       "url": "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html",
@@ -889,7 +889,7 @@
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00"
   },
   "stats": {
-    "total_runs": 328,
+    "total_runs": 329,
     "total_alerts": 59
   }
 }
