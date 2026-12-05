@@ -193,8 +193,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-04T15:31:47.546078+00:00",
-      "seen_at": "2026-12-04T15:32:40.627898+00:00"
+      "fetched_at": "2026-12-05T03:58:51.397804+00:00",
+      "seen_at": "2026-12-05T03:59:42.227959+00:00"
     },
     "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html": {
       "url": "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html",
@@ -889,7 +889,7 @@
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00"
   },
   "stats": {
-    "total_runs": 329,
+    "total_runs": 330,
     "total_alerts": 59
   }
 }
