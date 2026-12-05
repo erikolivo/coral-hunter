@@ -193,8 +193,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-05T03:58:51.397804+00:00",
-      "seen_at": "2026-12-05T03:59:42.227959+00:00"
+      "fetched_at": "2026-12-05T14:54:53.684977+00:00",
+      "seen_at": "2026-12-05T14:55:42.020034+00:00"
     },
     "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html": {
       "url": "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html",
@@ -825,6 +825,20 @@
       "verdict": "DEAL",
       "fetched_at": "2026-12-01T08:08:25.523306+00:00",
       "seen_at": "2026-12-01T08:09:14.355529+00:00"
+    },
+    "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": {
+      "url": "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html",
+      "name": "Llanta Durun 175/70r13 a2000",
+      "original_price": 115001.15,
+      "discount_price": 46.44,
+      "discount_pct": 100.0,
+      "image_url": "https://coralhipermercados.com/media/catalog/product/4/L/4LL051X-UN_1789692143805.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=182&width=192&canvas=192:182",
+      "product_id": "383080",
+      "category": "automotriz",
+      "is_promo_2x1": false,
+      "verdict": "DEAL",
+      "fetched_at": "2026-12-05T14:55:14.720581+00:00",
+      "seen_at": "2026-12-05T14:55:42.020042+00:00"
     }
   },
   "alert_cooldowns": {
@@ -886,10 +900,11 @@
     "https://coralhipermercados.com/aceite-girasol-2l-8668.html": "2026-11-26T16:01:32.364919+00:00",
     "https://coralhipermercados.com/agarradera-mueble-73-256mm-cp-159g-cent-2.html": "2026-11-27T00:53:07.640555+00:00",
     "https://coralhipermercados.com/arco-para-sierra-21-century-d55540-3983.html": "2026-11-27T15:51:08.335219+00:00",
-    "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00"
+    "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00",
+    "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": "2026-12-05T14:55:42.020022+00:00"
   },
   "stats": {
-    "total_runs": 330,
-    "total_alerts": 59
+    "total_runs": 331,
+    "total_alerts": 60
   }
 }
