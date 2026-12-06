@@ -193,8 +193,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-06T03:37:21.780817+00:00",
-      "seen_at": "2026-12-06T03:37:57.397748+00:00"
+      "fetched_at": "2026-12-06T14:53:21.993948+00:00",
+      "seen_at": "2026-12-06T14:54:21.826506+00:00"
     },
     "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html": {
       "url": "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html",
@@ -904,7 +904,7 @@
     "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": "2026-12-05T14:55:42.020022+00:00"
   },
   "stats": {
-    "total_runs": 333,
+    "total_runs": 334,
     "total_alerts": 60
   }
 }
