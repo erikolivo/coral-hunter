@@ -11,8 +11,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-04T22:54:19.937753+00:00",
-      "seen_at": "2026-12-04T22:54:37.545896+00:00"
+      "fetched_at": "2026-12-06T03:37:43.474516+00:00",
+      "seen_at": "2026-12-06T03:37:57.397766+00:00"
     },
     "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html": {
       "url": "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html",
@@ -193,8 +193,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-05T22:05:27.300793+00:00",
-      "seen_at": "2026-12-05T22:06:18.997518+00:00"
+      "fetched_at": "2026-12-06T03:37:21.780817+00:00",
+      "seen_at": "2026-12-06T03:37:57.397748+00:00"
     },
     "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html": {
       "url": "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html",
@@ -837,8 +837,8 @@
       "category": "automotriz",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-05T14:55:14.720581+00:00",
-      "seen_at": "2026-12-05T14:55:42.020042+00:00"
+      "fetched_at": "2026-12-06T03:37:37.334530+00:00",
+      "seen_at": "2026-12-06T03:37:57.397760+00:00"
     }
   },
   "alert_cooldowns": {
@@ -904,7 +904,7 @@
     "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": "2026-12-05T14:55:42.020022+00:00"
   },
   "stats": {
-    "total_runs": 332,
+    "total_runs": 333,
     "total_alerts": 60
   }
 }
