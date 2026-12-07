@@ -193,8 +193,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-07T03:54:16.336495+00:00",
-      "seen_at": "2026-12-07T03:54:46.072759+00:00"
+      "fetched_at": "2026-12-07T17:53:39.413851+00:00",
+      "seen_at": "2026-12-07T17:54:32.324187+00:00"
     },
     "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html": {
       "url": "https://coralhipermercados.com/foco-7w-colox-box-6500k-promo-x2-pzas-2.html",
@@ -839,6 +839,20 @@
       "verdict": "DEAL",
       "fetched_at": "2026-12-06T03:37:37.334530+00:00",
       "seen_at": "2026-12-06T03:37:57.397760+00:00"
+    },
+    "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html": {
+      "url": "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html",
+      "name": "Llanta Ilk 195/65r15 Li 91 comfort68",
+      "original_price": 1149998.85,
+      "discount_price": 58.85,
+      "discount_pct": 100.0,
+      "image_url": "https://coralhipermercados.com/media/catalog/product/4/L/4LL050X-UN_1789692098003.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=182&width=192&canvas=192:182",
+      "product_id": "253181",
+      "category": "automotriz",
+      "is_promo_2x1": false,
+      "verdict": "DEAL",
+      "fetched_at": "2026-12-07T17:54:01.932765+00:00",
+      "seen_at": "2026-12-07T17:54:32.324193+00:00"
     }
   },
   "alert_cooldowns": {
@@ -901,10 +915,11 @@
     "https://coralhipermercados.com/agarradera-mueble-73-256mm-cp-159g-cent-2.html": "2026-11-27T00:53:07.640555+00:00",
     "https://coralhipermercados.com/arco-para-sierra-21-century-d55540-3983.html": "2026-11-27T15:51:08.335219+00:00",
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00",
-    "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": "2026-12-05T14:55:42.020022+00:00"
+    "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": "2026-12-05T14:55:42.020022+00:00",
+    "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html": "2026-12-07T17:54:32.324177+00:00"
   },
   "stats": {
-    "total_runs": 336,
-    "total_alerts": 60
+    "total_runs": 337,
+    "total_alerts": 61
   }
 }
