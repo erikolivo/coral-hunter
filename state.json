@@ -11,8 +11,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-08T05:54:56.294372+00:00",
-      "seen_at": "2026-12-08T05:55:08.545777+00:00"
+      "fetched_at": "2026-12-08T17:27:45.931341+00:00",
+      "seen_at": "2026-12-08T17:28:05.573856+00:00"
     },
     "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html": {
       "url": "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html",
@@ -919,7 +919,7 @@
     "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html": "2026-12-07T17:54:32.324177+00:00"
   },
   "stats": {
-    "total_runs": 338,
+    "total_runs": 339,
     "total_alerts": 61
   }
 }
