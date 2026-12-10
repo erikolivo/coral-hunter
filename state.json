@@ -725,8 +725,8 @@
       "category": "automotriz",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-09T19:42:11.795869+00:00",
-      "seen_at": "2026-12-09T19:42:41.039124+00:00"
+      "fetched_at": "2026-12-10T08:40:47.686980+00:00",
+      "seen_at": "2026-12-10T08:41:19.374280+00:00"
     },
     "https://coralhipermercados.com/4a1304y-un.html": {
       "url": "https://coralhipermercados.com/4a1304y-un.html",
@@ -919,7 +919,7 @@
     "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html": "2026-12-07T17:54:32.324177+00:00"
   },
   "stats": {
-    "total_runs": 341,
+    "total_runs": 342,
     "total_alerts": 61
   }
 }
