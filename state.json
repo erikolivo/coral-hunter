@@ -725,8 +725,8 @@
       "category": "automotriz",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-16T03:20:10.602886+00:00",
-      "seen_at": "2026-12-16T03:20:29.253282+00:00"
+      "fetched_at": "2026-12-16T16:30:01.951375+00:00",
+      "seen_at": "2026-12-16T16:30:28.540034+00:00"
     },
     "https://coralhipermercados.com/4a1304y-un.html": {
       "url": "https://coralhipermercados.com/4a1304y-un.html",
@@ -853,6 +853,20 @@
       "verdict": "DEAL",
       "fetched_at": "2026-12-07T17:54:01.932765+00:00",
       "seen_at": "2026-12-07T17:54:32.324193+00:00"
+    },
+    "https://coralhipermercados.com/caja-de-distribucion-ge-gtl240s-2066.html": {
+      "url": "https://coralhipermercados.com/caja-de-distribucion-ge-gtl240s-2066.html",
+      "name": "Caja De Distribucion ge/gtl240s",
+      "original_price": 1149998.85,
+      "discount_price": 9.26,
+      "discount_pct": 100.0,
+      "image_url": "https://coralhipermercados.com/media/catalog/product/4/m/4m91s0h.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=182&width=192&canvas=192:182",
+      "product_id": "255413",
+      "category": "material-electrico",
+      "is_promo_2x1": false,
+      "verdict": "DEAL",
+      "fetched_at": "2026-12-16T16:29:49.017164+00:00",
+      "seen_at": "2026-12-16T16:30:28.540027+00:00"
     }
   },
   "alert_cooldowns": {
@@ -916,10 +930,11 @@
     "https://coralhipermercados.com/arco-para-sierra-21-century-d55540-3983.html": "2026-11-27T15:51:08.335219+00:00",
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00",
     "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": "2026-12-05T14:55:42.020022+00:00",
-    "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html": "2026-12-07T17:54:32.324177+00:00"
+    "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html": "2026-12-07T17:54:32.324177+00:00",
+    "https://coralhipermercados.com/caja-de-distribucion-ge-gtl240s-2066.html": "2026-12-16T16:30:28.540018+00:00"
   },
   "stats": {
-    "total_runs": 350,
-    "total_alerts": 61
+    "total_runs": 351,
+    "total_alerts": 62
   }
 }
