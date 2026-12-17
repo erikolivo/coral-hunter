@@ -865,8 +865,8 @@
       "category": "material-electrico",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-16T23:17:46.336415+00:00",
-      "seen_at": "2026-12-16T23:18:27.190929+00:00"
+      "fetched_at": "2026-12-17T12:05:27.802790+00:00",
+      "seen_at": "2026-12-17T12:05:57.763708+00:00"
     }
   },
   "alert_cooldowns": {
@@ -934,7 +934,7 @@
     "https://coralhipermercados.com/caja-de-distribucion-ge-gtl240s-2066.html": "2026-12-16T16:30:28.540018+00:00"
   },
   "stats": {
-    "total_runs": 352,
+    "total_runs": 353,
     "total_alerts": 62
   }
 }
