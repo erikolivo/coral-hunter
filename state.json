@@ -11,8 +11,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-11T22:40:46.361928+00:00",
-      "seen_at": "2026-12-11T22:41:06.337691+00:00"
+      "fetched_at": "2026-12-17T22:37:40.548833+00:00",
+      "seen_at": "2026-12-17T22:37:54.869246+00:00"
     },
     "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html": {
       "url": "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html",
@@ -867,6 +867,20 @@
       "verdict": "DEAL",
       "fetched_at": "2026-12-17T18:09:25.302778+00:00",
       "seen_at": "2026-12-17T18:10:08.627812+00:00"
+    },
+    "https://coralhipermercados.com/cuarzo-calacatta-negro-2440x750x15mm-492.html": {
+      "url": "https://coralhipermercados.com/cuarzo-calacatta-negro-2440x750x15mm-492.html",
+      "name": "CUARZO CALACATTA NEGRO 2440X750X15MM/492",
+      "original_price": 148.36,
+      "discount_price": 59.34,
+      "discount_pct": 60.0,
+      "image_url": "https://coralhipermercados.com/media/catalog/product/4/C/4CKG0D5-UN_1797439780140.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=182&width=192&canvas=192:182",
+      "product_id": "408334",
+      "category": "acabados",
+      "is_promo_2x1": false,
+      "verdict": "DEAL",
+      "fetched_at": "2026-12-17T22:37:40.549141+00:00",
+      "seen_at": "2026-12-17T22:37:54.869258+00:00"
     }
   },
   "alert_cooldowns": {
@@ -931,10 +945,11 @@
     "https://coralhipermercados.com/adaptad-3serv-1482w-box-polariz-15a-blan-6129.html": "2026-12-01T08:09:14.355469+00:00",
     "https://coralhipermercados.com/llanta-durun-175-70r13-a2000.html": "2026-12-05T14:55:42.020022+00:00",
     "https://coralhipermercados.com/llanta-r-ilink-195-65r15-li-91-comfort68-997.html": "2026-12-07T17:54:32.324177+00:00",
-    "https://coralhipermercados.com/caja-de-distribucion-ge-gtl240s-2066.html": "2026-12-16T16:30:28.540018+00:00"
+    "https://coralhipermercados.com/caja-de-distribucion-ge-gtl240s-2066.html": "2026-12-16T16:30:28.540018+00:00",
+    "https://coralhipermercados.com/cuarzo-calacatta-negro-2440x750x15mm-492.html": "2026-12-17T22:37:54.869233+00:00"
   },
   "stats": {
-    "total_runs": 354,
-    "total_alerts": 62
+    "total_runs": 355,
+    "total_alerts": 63
   }
 }
