@@ -725,8 +725,8 @@
       "category": "automotriz",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-19T20:00:39.466114+00:00",
-      "seen_at": "2026-12-19T20:01:04.109755+00:00"
+      "fetched_at": "2026-12-20T20:23:41.443302+00:00",
+      "seen_at": "2026-12-20T20:24:17.180509+00:00"
     },
     "https://coralhipermercados.com/4a1304y-un.html": {
       "url": "https://coralhipermercados.com/4a1304y-un.html",
@@ -949,7 +949,7 @@
     "https://coralhipermercados.com/cuarzo-calacatta-negro-2440x750x15mm-492.html": "2026-12-17T22:37:54.869233+00:00"
   },
   "stats": {
-    "total_runs": 367,
+    "total_runs": 368,
     "total_alerts": 63
   }
 }
