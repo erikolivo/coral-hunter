@@ -11,8 +11,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-20T16:32:13.516016+00:00",
-      "seen_at": "2026-12-20T16:32:30.816621+00:00"
+      "fetched_at": "2026-12-21T00:02:20.708205+00:00",
+      "seen_at": "2026-12-21T00:02:34.917935+00:00"
     },
     "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html": {
       "url": "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html",
@@ -879,8 +879,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-20T16:32:13.516325+00:00",
-      "seen_at": "2026-12-20T16:32:30.816637+00:00"
+      "fetched_at": "2026-12-21T00:02:20.708398+00:00",
+      "seen_at": "2026-12-21T00:02:34.917947+00:00"
     }
   },
   "alert_cooldowns": {
@@ -949,7 +949,7 @@
     "https://coralhipermercados.com/cuarzo-calacatta-negro-2440x750x15mm-492.html": "2026-12-17T22:37:54.869233+00:00"
   },
   "stats": {
-    "total_runs": 368,
+    "total_runs": 369,
     "total_alerts": 63
   }
 }
