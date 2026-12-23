@@ -11,8 +11,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-22T20:06:39.346429+00:00",
-      "seen_at": "2026-12-22T20:06:54.344165+00:00"
+      "fetched_at": "2026-12-23T12:53:50.698242+00:00",
+      "seen_at": "2026-12-23T12:54:12.597863+00:00"
     },
     "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html": {
       "url": "https://coralhipermercados.com/esmeril-multiuso-1-6hp-110vv-v-cp5005-1-4894.html",
@@ -879,8 +879,8 @@
       "category": "acabados",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-22T20:06:39.346574+00:00",
-      "seen_at": "2026-12-22T20:06:54.344169+00:00"
+      "fetched_at": "2026-12-23T12:53:50.698397+00:00",
+      "seen_at": "2026-12-23T12:54:12.597869+00:00"
     },
     "https://coralhipermercados.com/abby-s-dollhouse-fig-musical-6069443.html": {
       "url": "https://coralhipermercados.com/abby-s-dollhouse-fig-musical-6069443.html",
@@ -893,8 +893,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-23T00:53:20.189237+00:00",
-      "seen_at": "2026-12-23T00:54:27.221837+00:00"
+      "fetched_at": "2026-12-23T12:53:15.710149+00:00",
+      "seen_at": "2026-12-23T12:54:12.597851+00:00"
     }
   },
   "alert_cooldowns": {
@@ -964,7 +964,7 @@
     "https://coralhipermercados.com/abby-s-dollhouse-fig-musical-6069443.html": "2026-12-22T13:12:36.627988+00:00"
   },
   "stats": {
-    "total_runs": 375,
+    "total_runs": 376,
     "total_alerts": 64
   }
 }
