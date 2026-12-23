@@ -725,8 +725,8 @@
       "category": "automotriz",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-23T00:53:48.876822+00:00",
-      "seen_at": "2026-12-23T00:54:27.221849+00:00"
+      "fetched_at": "2026-12-23T19:25:24.260376+00:00",
+      "seen_at": "2026-12-23T19:25:59.667236+00:00"
     },
     "https://coralhipermercados.com/4a1304y-un.html": {
       "url": "https://coralhipermercados.com/4a1304y-un.html",
@@ -893,8 +893,8 @@
       "category": "hogar",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-23T12:53:15.710149+00:00",
-      "seen_at": "2026-12-23T12:54:12.597851+00:00"
+      "fetched_at": "2026-12-23T19:24:58.373941+00:00",
+      "seen_at": "2026-12-23T19:25:59.667228+00:00"
     }
   },
   "alert_cooldowns": {
@@ -964,7 +964,7 @@
     "https://coralhipermercados.com/abby-s-dollhouse-fig-musical-6069443.html": "2026-12-22T13:12:36.627988+00:00"
   },
   "stats": {
-    "total_runs": 376,
+    "total_runs": 377,
     "total_alerts": 64
   }
 }
