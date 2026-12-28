@@ -907,8 +907,8 @@
       "category": "maquinaria",
       "is_promo_2x1": false,
       "verdict": "DEAL",
-      "fetched_at": "2026-12-27T22:43:57.450732+00:00",
-      "seen_at": "2026-12-27T22:44:16.495501+00:00"
+      "fetched_at": "2026-12-28T02:32:08.514430+00:00",
+      "seen_at": "2026-12-28T02:32:29.154902+00:00"
     }
   },
   "alert_cooldowns": {
@@ -979,7 +979,7 @@
     "https://coralhipermercados.com/grapa-90-25-empaque-de-5000-piezas-century6147.html": "2026-12-27T12:22:46.824223+00:00"
   },
   "stats": {
-    "total_runs": 391,
+    "total_runs": 392,
     "total_alerts": 65
   }
 }
